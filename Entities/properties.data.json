@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "name": "Heritage Townhouse",
+    "type": "Townhouse",
+    "location": "Old Town",
+    "bedrooms": 3,
+    "bathrooms": 4,
+    "area_m2": 220,
+    "recommended": true,
+    "status": "For Sale",
+    "price_min": 1600000,
+    "price_max": 1750000,
+    "images": [
+      "https://images.pexels.com/photos/7031409/pexels-photo-7031409.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Urban Oasis Apartment",
+    "type": "Apartment",
+    "location": "Business Bay",
+    "bedrooms": 2,
+    "bathrooms": 3,
+    "area_m2": 145,
+    "recommended": false,
+    "status": "For Sale",
+    "price_min": 850000,
+    "price_max": 950000,
+    "images": [
+      "https://images.pexels.com/photos/1643383/pexels-photo-1643383.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Villa Serenity",
+    "type": "Villa",
+    "location": "Palm Residences",
+    "bedrooms": 6,
+    "bathrooms": 7,
+    "area_m2": 650,
+    "recommended": true,
+    "status": "For Sale",
+    "price_min": 4200000,
+    "price_max": 4500000,
+    "images": [
+      "https://images.pexels.com/photos/2102587/pexels-photo-2102587.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "City Garden Residence",
+    "type": "Apartment",
+    "location": "City Walk",
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "area_m2": 180,
+    "recommended": false,
+    "status": "For Sale",
+    "price_min": 1100000,
+    "price_max": 1250000,
+    "images": [
+      "https://images.pexels.com/photos/3639546/pexels-photo-3639546.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Palm Horizon Villa",
+    "type": "Villa",
+    "location": "Palm Jumeirah",
+    "bedrooms": 5,
+    "bathrooms": 6,
+    "area_m2": 520,
+    "recommended": true,
+    "status": "For Sale",
+    "price_min": 3500000,
+    "price_max": 3800000,
+    "images": [
+      "https://images.pexels.com/photos/7031406/pexels-photo-7031406.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Downtown Penthouse",
+    "type": "Penthouse",
+    "location": "Downtown",
+    "bedrooms": 4,
+    "bathrooms": 5,
+    "area_m2": 400,
+    "recommended": false,
+    "status": "For Sale",
+    "price_min": 2700000,
+    "price_max": 2900000,
+    "images": [
+      "https://images.pexels.com/photos/6585751/pexels-photo-6585751.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Harborview Townhome",
+    "type": "Townhouse",
+    "location": "Marina",
+    "bedrooms": 3,
+    "bathrooms": 4,
+    "area_m2": 210,
+    "recommended": true,
+    "status": "For Sale",
+    "price_min": 1450000,
+    "price_max": 1600000,
+    "images": [
+      "https://images.pexels.com/photos/1700210/pexels-photo-1700210.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Hillside Retreat",
+    "type": "Villa",
+    "location": "Green Hills",
+    "bedrooms": 4,
+    "bathrooms": 5,
+    "area_m2": 460,
+    "recommended": false,
+    "status": "For Sale",
+    "price_min": 2200000,
+    "price_max": 2400000,
+    "images": [
+      "https://images.pexels.com/photos/259580/pexels-photo-259580.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Sunset Boulevard Apartment",
+    "type": "Apartment",
+    "location": "Sunset Blvd",
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "area_m2": 130,
+    "recommended": true,
+    "status": "For Sale",
+    "price_min": 900000,
+    "price_max": 1020000,
+    "images": [
+      "https://images.pexels.com/photos/1918291/pexels-photo-1918291.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Azure Beach Villa",
+    "type": "Villa",
+    "location": "Blue Waters",
+    "bedrooms": 5,
+    "bathrooms": 6,
+    "area_m2": 580,
+    "recommended": true,
+    "status": "For Sale",
+    "price_min": 3900000,
+    "price_max": 4200000,
+    "images": [
+      "https://images.pexels.com/photos/261187/pexels-photo-261187.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    ]
+  }
+]

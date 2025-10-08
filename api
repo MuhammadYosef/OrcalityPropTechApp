@@ -1,0 +1,33 @@
+// JavaScript Example: Reading Entities
+// Filterable fields: name, type, location, price_min, price_max, bedrooms, bathrooms, area_sqm, description, images, status, orcality_recommended, latitude, longitude, features
+async function fetchPropertyEntities() {
+	const response = await fetch(
+		`https://app.base44.com/api/apps/68e3d6ff7dea44668acc6e2e/entities/Property`,
+		{
+			headers: {
+				api_key: "dca7908940c341ff9702231766a0ac4c", // or use await User.me() to get the API key
+				"Content-Type": "application/json",
+			},
+		}
+	);
+	const data = await response.json();
+	console.log(data);
+}
+
+// JavaScript Example: Updating an Entity
+// Filterable fields: name, type, location, price_min, price_max, bedrooms, bathrooms, area_sqm, description, images, status, orcality_recommended, latitude, longitude, features
+async function updatePropertyEntity(entityId, updateData) {
+	const response = await fetch(
+		`https://app.base44.com/api/apps/68e3d6ff7dea44668acc6e2e/entities/Property/${entityId}`,
+		{
+			method: "PUT",
+			headers: {
+				api_key: "dca7908940c341ff9702231766a0ac4c", // or use await User.me() to get the API key
+				"Content-Type": "application/json",
+			},
+			body: JSON.stringify(updateData),
+		}
+	);
+	const data = await response.json();
+	console.log(data);
+}

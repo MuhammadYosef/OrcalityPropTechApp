@@ -1,0 +1,55 @@
+{
+  "name": "Inquiry",
+  "type": "object",
+  "properties": {
+    "full_name": {
+      "type": "string",
+      "description": "Client's full name"
+    },
+    "email": {
+      "type": "string",
+      "format": "email",
+      "description": "Client's email address"
+    },
+    "phone": {
+      "type": "string",
+      "description": "Client's phone number"
+    },
+    "preferred_property_type": {
+      "type": "string",
+      "enum": [
+        "Apartment",
+        "Villa",
+        "Land",
+        "Penthouse",
+        "Townhouse",
+        "Any"
+      ],
+      "description": "Preferred property type"
+    },
+    "budget_range": {
+      "type": "string",
+      "description": "Client's budget range"
+    },
+    "message": {
+      "type": "string",
+      "description": "Additional message or requirements"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "New",
+        "Contacted",
+        "In Progress",
+        "Closed"
+      ],
+      "default": "New",
+      "description": "Inquiry status"
+    }
+  },
+  "required": [
+    "full_name",
+    "email",
+    "phone"
+  ]
+}
