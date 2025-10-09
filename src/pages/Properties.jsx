@@ -1,14 +1,14 @@
 import React, { useState, useEffect } from "react";
-import Property from "@/Entities/properties.data.json";
+import Property from "@/entities/properties.data.json";
 import { Button } from "@/components/ui/button";
 import { Grid3x3, Map as MapIcon } from "lucide-react";
 import { motion } from "framer-motion";
 
-import SearchBar from "../Components/properties/SearchBar";
-import FilterPanel from "../components/properties/FilterPanel";
-import PropertyCard from "../components/properties/PropertyCard";
-import PropertyModal from "../components/properties/PropertyModal";
-import MapView from "../Components/properties/MapView";
+import SearchBar from "@/components/properties/SearchBar";
+import FilterPanel from "@/components/properties/FilterPanel";
+import PropertyCard from "@/components/properties/PropertyCard";
+import PropertyModal from "@/components/properties/PropertyModal";
+import MapView from "../components/properties/MapView";
 
 export default function Properties() {
 	const [properties, setProperties] = useState([]);

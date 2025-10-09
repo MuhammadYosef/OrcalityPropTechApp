@@ -1,6 +1,6 @@
 import React from "react";
 import HeroSection from "../components/home/HeroSection";
-import FeaturedProperties from "../Components/home/FeaturedProperties.jsx";
+import FeaturedProperties from "@/components/home/FeaturedProperties.jsx";
 import WhyChooseUs from "../components/home/WhyChooseUs";
 import CTASection from "../components/home/CTASection";
 

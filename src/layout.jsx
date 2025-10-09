@@ -3,7 +3,7 @@ import { Link, useLocation } from "react-router-dom";
 import { createPageUrl } from "@/utils";
 import { Home, Building2, Users, Mail, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import Logo from "./src/assets/Logo.png";
+import Logo from "@/assets/Logo.png";
 
 export default function Layout({ children, currentPageName }) {
 	const location = useLocation();

@@ -1,10 +1,10 @@
 import React from "react";
 import { Routes, Route } from "react-router-dom";
-import Home from "../Pages/Home.jsx";
-import About from "../Pages/About.jsx";
-import Contact from "../Pages/Contact.jsx";
-import Properties from "../Pages/Properties.jsx";
-import Layout from "../Layout.jsx";
+import Home from "@/pages/Home.jsx";
+import About from "@/pages/About.jsx";
+import Contact from "@/pages/Contact.jsx";
+import Properties from "@/pages/Properties.jsx";
+import Layout from "@/layout.jsx";
 
 export default function App() {
 	return (

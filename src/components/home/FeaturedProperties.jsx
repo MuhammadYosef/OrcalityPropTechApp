@@ -1,9 +1,9 @@
 import React, { useState, useEffect } from "react";
-import propertiesData from "@/Entities/properties.data.json";
-import { Link } from "react-router-dom";
+import propertiesData from "@/entities/properties.data.json";
+import { Button } from "@/Components/ui/button";
 import { createPageUrl } from "@/utils";
+import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
-import { Button } from "@/components/ui/button";
 import { Bed, Bath, Maximize, MapPin, Star, ArrowRight } from "lucide-react";
 
 export default function FeaturedProperties() {
