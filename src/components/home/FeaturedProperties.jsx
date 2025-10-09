@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from "react";
 import propertiesData from "@/entities/properties.data.json";
-import { Button } from "@/Components/ui/button";
+import { Button } from "@/components/ui/button";
 import { createPageUrl } from "@/utils";
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
