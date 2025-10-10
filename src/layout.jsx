@@ -11,9 +11,7 @@ export default function Layout({ children, currentPageName }) {
 	const [mobileMenuOpen, setMobileMenuOpen] = React.useState(false);
 
 	React.useEffect(() => {
-		const handleScroll = () => {
-			setIsScrolled(window.scrollY > 20);
-		};
+		const handleScroll = () => setIsScrolled(window.scrollY > 20);
 		window.addEventListener("scroll", handleScroll);
 		return () => window.removeEventListener("scroll", handleScroll);
 	}, []);
@@ -25,10 +23,9 @@ export default function Layout({ children, currentPageName }) {
 		{ name: "Contact", path: "Contact", icon: Mail },
 	];
 
-	const isActive = (path) => {
-		return location.pathname === createPageUrl(path);
-	};
+	const isActive = (path) => location.pathname === createPageUrl(path);
 
+	// Always scroll to top on route change
 	React.useEffect(() => {
 		window.scrollTo({ top: 0, behavior: "smooth" });
 	}, [location.pathname]);
@@ -43,18 +40,18 @@ export default function Layout({ children, currentPageName }) {
           --orcality-gray: #666666;
           --orcality-light-gray: #F5F5F5;
         }
-        
+
         @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
-        
+
         body {
           font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
           color: var(--orcality-dark);
         }
-        
+
         h1, h2, h3, h4, h5, h6 {
           font-family: 'Playfair Display', serif;
         }
-        
+
         .luxury-text-gradient {
           background: linear-gradient(135deg, var(--orcality-gold) 0%, var(--orcality-gold-dark) 100%);
           -webkit-background-clip: text;
@@ -62,21 +59,16 @@ export default function Layout({ children, currentPageName }) {
           background-clip: text;
         }
 
-		.luxury-text-gradient-bright {
-			background: linear-gradient(135deg, #FFD700 0%, #FDB931 50%, #FF8C00 100%);
-			-webkit-background-clip: text;
-			-webkit-text-fill-color: transparent;
-			background-clip: text;
-			}
-        
-        .gold-accent {
-          color: var(--orcality-gold);
+        .luxury-text-gradient-bright {
+          background: linear-gradient(135deg, #FFD700 0%, #FDB931 50%, #FF8C00 100%);
+          -webkit-background-clip: text;
+          -webkit-text-fill-color: transparent;
+          background-clip: text;
         }
-        
-        .luxury-border {
-          border-color: var(--orcality-gold);
-        }
-        
+
+        .gold-accent { color: var(--orcality-gold); }
+        .luxury-border { border-color: var(--orcality-gold); }
+
         .smooth-transition {
           transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
         }
@@ -102,7 +94,6 @@ export default function Layout({ children, currentPageName }) {
 								alt="Orcality Logo"
 								className="h-14 md:h-16 lg:h-20 w-auto object-contain group-hover:scale-105 smooth-transition"
 							/>
-
 							<span
 								className="text-3xl font-bold"
 								style={{ fontFamily: "Playfair Display" }}
@@ -204,6 +195,7 @@ export default function Layout({ children, currentPageName }) {
 			<footer className="bg-[#1A1A1A] text-white mt-20">
 				<div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
 					<div className="grid grid-cols-1 md:grid-cols-4 gap-12">
+						{/* Brand */}
 						<div className="md:col-span-2">
 							<div className="flex items-center gap-3 mb-6">
 								<div className="w-12 h-12 bg-gradient-to-br from-[#C9A86A] to-[#B8860B] rounded-lg flex items-center justify-center relative">
@@ -213,7 +205,6 @@ export default function Layout({ children, currentPageName }) {
 										className="h-32 md:h-40 lg:h-48 w-auto object-contain group-hover:scale-105 smooth-transition absolute"
 									/>
 								</div>
-
 								<span
 									className="text-3xl font-bold"
 									style={{ fontFamily: "Playfair Display" }}
@@ -230,24 +221,28 @@ export default function Layout({ children, currentPageName }) {
 								<a
 									href="#"
 									className="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-[#C9A86A] smooth-transition"
+									aria-label="Facebook"
 								>
 									<span className="text-sm">f</span>
 								</a>
 								<a
 									href="#"
 									className="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-[#C9A86A] smooth-transition"
+									aria-label="LinkedIn"
 								>
 									<span className="text-sm">in</span>
 								</a>
 								<a
 									href="#"
 									className="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-[#C9A86A] smooth-transition"
+									aria-label="Instagram"
 								>
 									<span className="text-sm">ig</span>
 								</a>
 							</div>
 						</div>
 
+						{/* Quick Links */}
 						<div>
 							<h3
 								className="text-lg font-semibold mb-4"
@@ -269,6 +264,36 @@ export default function Layout({ children, currentPageName }) {
 							</ul>
 						</div>
 
+						{/* Legal */}
+						<div>
+							<h3
+								className="text-lg font-semibold mb-4"
+								style={{ fontFamily: "Playfair Display" }}
+							>
+								Legal
+							</h3>
+							<ul className="space-y-3">
+								<li>
+									<Link
+										to="/privacy"
+										className="text-gray-400 hover:text-[#C9A86A] smooth-transition"
+									>
+										Privacy Policy
+									</Link>
+								</li>
+								<li>
+									<Link
+										to="/terms"
+										className="text-gray-400 hover:text-[#C9A86A] smooth-transition"
+									>
+										Terms of Service
+									</Link>
+								</li>
+							</ul>
+						</div>
+
+						{/* Contact */}
+						<div className="md:hidden" />
 						<div>
 							<h3
 								className="text-lg font-semibold mb-4"
@@ -281,7 +306,7 @@ export default function Layout({ children, currentPageName }) {
 								<li>Premium District</li>
 								<li className="pt-2">
 									<a
-										href="tel:+1234567890"
+										href="tel:+972506799906"
 										className="hover:text-[#C9A86A] smooth-transition"
 									>
 										+972-50-679-9906
@@ -299,10 +324,19 @@ export default function Layout({ children, currentPageName }) {
 						</div>
 					</div>
 
+					{/* Bottom bar */}
 					<div className="border-t border-white/10 mt-12 pt-8 text-center text-gray-400 text-sm">
 						<p>
-							&copy; 2025 Orcality All rights reserved. Luxury Real Estate
+							&copy; 2025 Orcality. All rights reserved. Luxury Real Estate
 							Solutions.
+							<span className="mx-2">•</span>
+							<Link to="/privacy" className="hover:text-[#C9A86A]">
+								Privacy
+							</Link>
+							<span className="mx-2">•</span>
+							<Link to="/terms" className="hover:text-[#C9A86A]">
+								Terms
+							</Link>
 						</p>
 					</div>
 				</div>
